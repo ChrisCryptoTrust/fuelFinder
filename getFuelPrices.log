@@ -1,6 +1,5 @@
-Thu 24 Dec 21:00:01 GMT 2026
-regenerateStatusCode=401
-Failed to reauthorise and regenerate 1 time(s) before proceeding
+Fri 25 Dec 21:00:01 GMT 2026
+regenerateStatusCode=200
 previousRunDate='2026-12-23'
 Batch number:  1, skipped, status code: 500 Internal Server Error
 Batch number:  2, status code (200 is good): 200
