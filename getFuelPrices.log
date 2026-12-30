@@ -1,20 +1,19 @@
-Tue 29 Dec 21:00:01 GMT 2026
-regenerateStatusCode=401
-Failed to reauthorise and regenerate 1 time(s) before proceeding
+Wed 30 Dec 21:00:01 GMT 2026
+regenerateStatusCode=200
 previousRunDate='2026-12-23'
-Batch number:  1, status code (200 is good): 200
-Cupar Superstore - Petrol Filling Station price change: -1.0
-Batch number:  2, skipped, status code: 500 Internal Server Error
+Batch number:  1, skipped, status code: 500 Internal Server Error
+Batch number:  2, status code (200 is good): 200
 Batch number:  3, status code (200 is good): 200
-Batch number:  4, status code (200 is good): 200
+Batch number:  4, skipped, status code: 500 Internal Server Error
 Batch number:  5, status code (200 is good): 200
 Batch number:  6, status code (200 is good): 200
 Batch number:  7, status code (200 is good): 200
 Batch number:  8, status code (200 is good): 200
 Batch number:  9, status code (200 is good): 200
-Batch number: 10, 404, no more new prices
+Batch number: 10, status code (200 is good): 200
+Batch number: 11, 404, no more new prices
 Number of stations in input file: 13
 Number of stations in output: 13
-Number of price updates in this run: 1
+Number of price updates in this run: 0
 Write index.html: returnCode=0
 Write detail.html: returnCode=0
