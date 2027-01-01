@@ -1,11 +1,12 @@
-Thu 31 Dec 21:18:13 GMT 2026
+Fri  1 Jan 21:00:01 GMT 2027
 regenerateStatusCode=200
 previousRunDate='2026-12-31'
 Batch number:  1, status code (200 is good): 200
-Batch number:  2, status code (200 is good): 200
+Batch number:  2, skipped, status code: 500 Internal Server Error
 Batch number:  3, status code (200 is good): 200
-Batch number:  4, 404, no more new prices
-Run date updated to:  2026-12-31
+Batch number:  4, status code (200 is good): 200
+Batch number:  5, status code (200 is good): 200
+Batch number:  6, 404, no more new prices
 Number of stations in input file: 13
 Number of stations in output: 13
 Number of price updates in this run: 0
